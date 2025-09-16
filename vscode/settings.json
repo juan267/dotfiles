@@ -1,0 +1,50 @@
+{
+  "window.commandCenter": true,
+  "workbench.colorTheme": "Default Dark Modern",
+  "git.enableSmartCommit": true,
+  "[ruby]": {
+    "editor.defaultFormatter": "Shopify.ruby-lsp",
+    "tailwindCSS.experimental.classRegex": ["\\bclass:\\s*[\"']([^\"']*)[\"']"]
+  },
+  "rubyLsp.formatter": "standard",
+  "rubyLsp.linters": ["standard"],
+  "rubyLsp.enabledFeatures": {
+    "codeActions": true,
+    "diagnostics": true,
+    "documentHighlights": true,
+    "documentLink": true,
+    "documentSymbols": true,
+    "foldingRanges": true,
+    "formatting": true,
+    "hover": true,
+    "inlayHint": true,
+    "onTypeFormatting": true,
+    "selectionRanges": true,
+    "semanticHighlighting": true,
+    "completion": true
+  },
+  "[erb]": {
+    "tailwindCSS.experimental.classRegex": ["\\bclass:\\s*[\"']([^\"']*)[\"']"]
+  },
+  "files.autoSave": "onFocusChange",
+  "tailwindCSS.includeLanguages": {
+    "ruby": "html"
+  },
+  "headwind.classRegex": {
+    "ruby": "\\bclass:\\s*[\"']([^\"']*)[\"']",
+    "html": "\\bclass\\s*=\\s*[\\\"\\'](https://github.com/heybourn/headwind/blob/HEAD/[_a-zA-Z0-9\\s\\-\\:\\/]+)[\\\"\\']",
+    "javascriptreact": "(?:\\bclassName\\s*=\\s*[\\\"\\'](https://github.com/heybourn/headwind/blob/HEAD/[_a-zA-Z0-9\\s\\-\\:\\/]+)[\\\"\\'])|(?:\\btw\\s*`([_a-zA-Z0-9\\s\\-\\:\\/]*)`)"
+  },
+  "editor.fontFamily": "'Monaspace Neon', monospace",
+  "editor.fontSize": 14,
+  "editor.tabSize": 2,
+  "editor.renderWhitespace": "all",
+  "editor.wordWrap": "on",
+  "editor.scrollBeyondLastLine": false,
+  "editor.guides.bracketPairs": true,
+  "editor.smoothScrolling": true,
+  "workbench.editor.wrapTabs": true,
+  "workbench.editor.tabSizing": "fit",
+  "workbench.editor.revealIfOpen": true,
+  "workbench.editor.highlightModifiedTabs": true
+}
