@@ -1,52 +1,131 @@
-// Place your key bindings in this file to override the defaults
+// Place your key bindings in this file to override the defaultsauto[]
 [
-  {
-    "key": "cmd+i",
-    "command": "composerMode.agent"
-  },
-  {
-    "key": "cmd+e",
-    "command": "composerMode.background"
-  },
-  {
-    "key": "cmd+e",
-    "command": "composerMode.background"
-  },
   {
     "key": "alt+cmd+r",
     "command": "editor.action.revealDefinition",
     "when": "editorHasDefinitionProvider && editorTextFocus"
   },
   {
-    "key": "f12",
-    "command": "-editor.action.revealDefinition",
-    "when": "editorHasDefinitionProvider && editorTextFocus"
+    "key": "shift+cmd+b",
+    "command": "editor.action.jumpToBracket"
+  },
+  {
+    "key": "alt+space",
+    "command": "editor.action.triggerSuggest",
+    "when": "editorHasCompletionItemProvider && textInputFocus && !editorReadonly"
+  },
+  {
+    "key": "ctrl+space",
+    "command": "-editor.action.triggerSuggest",
+    "when": "editorHasCompletionItemProvider && textInputFocus && !editorReadonly"
+  },
+  {
+    "key": "alt+cmd+m",
+    "command": "fileutils.moveFile"
+  },
+  {
+    "key": "alt+escape",
+    "command": "-editor.action.triggerSuggest",
+    "when": "editorHasCompletionItemProvider && textInputFocus && !editorReadonly"
+  },
+  {
+    "key": "cmd+y",
+    "command": "default:redo"
+  },
+  {
+    "key": "cmd+;",
+    "command": "workbench.action.terminal.focus"
+  },
+  {
+    "key": "ctrl+e",
+    "command": "editor.emmet.action.expandAbbreviation"
+  },
+  {
+    "key": "shift+cmd+j",
+    "command": "editor.emmet.action.splitJoinTag"
+  },
+  {
+    "key": "shift+cmd+a",
+    "command": "editor.action.smartSelect.expand",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "shift+cmd+r",
+    "command": "-workbench.action.showAllSymbols"
+  },
+  {
+    "key": "shift+cmd+r",
+    "command": "editor.action.rename",
+    "when": "editorHasRenameProvider && editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "cmd+b",
+    "command": "workbench.action.splitEditor"
   },
   {
     "key": "cmd+\\",
     "command": "workbench.action.toggleSidebarVisibility"
   },
   {
-    "key": "cmd+k cmd+b",
-    "command": "-workbench.action.toggleSidebarVisibility"
+    "key": "alt+]",
+    "command": "-metaGo.bookmark.next",
+    "when": "editorTextFocus"
   },
   {
-    "key": "cmd+k cmd+b",
-    "command": "workbench.action.splitEditor"
+    "key": "alt+[",
+    "command": "-metaGo.bookmark.previous",
+    "when": "editorTextFocus"
   },
   {
-    "key": "cmd+\\",
-    "command": "-workbench.action.splitEditor"
+    "key": "cmd+l",
+    "command": "-expandLineSelection",
+    "when": "editorFocus"
   },
   {
-    "key": "s backspace",
-    "command": "workbench.action.terminal.splitActiveTab",
-    "when": "terminalProcessSupported && terminalTabsFocus"
+    "key": "shift+cmd+enter",
+    "command": "-continue.acceptDiff"
   },
   {
-    "key": "cmd+\\",
-    "command": "-workbench.action.terminal.splitActiveTab",
-    "when": "terminalProcessSupported && terminalTabsFocus"
+    "key": "alt+cmd+n",
+    "command": "-continue.rejectVerticalDiffBlock"
+  },
+  {
+    "key": "cmd+o",
+    "command": "-workbench.action.files.openFile",
+    "when": "false"
+  },
+  {
+    "key": "cmd+o",
+    "command": "-workbench.action.files.openFolderViaWorkspace",
+    "when": "!openFolderWorkspaceSupport && workbenchState == 'workspace'"
+  },
+  {
+    "key": "cmd+o",
+    "command": "-workbench.action.files.openFileFolder",
+    "when": "isMacNative && openFolderWorkspaceSupport"
+  },
+  {
+    "key": "cmd+o",
+    "command": "-workbench.action.files.openLocalFileFolder",
+    "when": "remoteFileDialogVisible"
+  },
+  {
+    "key": "cmd+o",
+    "command": "aichat.newfollowupaction"
+  },
+  {
+    "key": "cmd+y",
+    "command": "-aichat.newfollowupaction"
+  },
+  {
+    "key": "shift+cmd+k",
+    "command": "aipopup.action.modal.generate",
+    "when": "editorFocus && !composerBarIsVisible"
+  },
+  {
+    "key": "cmd+k",
+    "command": "-aipopup.action.modal.generate",
+    "when": "editorFocus && !composerBarIsVisible"
   },
   {
     "key": "cmd+k cmd+w",
@@ -57,23 +136,19 @@
     "command": "-workbench.action.closeAllEditors"
   },
   {
-    "key": "cmd+shift+[",
-    "command": "editor.fold",
-    "when": "editorTextFocus"
+    "key": "cmd+i",
+    "command": "composerMode.agent"
   },
   {
-    "key": "cmd+shift+]",
-    "command": "editor.unfold",
-    "when": "editorTextFocus"
+    "key": "cmd+l",
+    "command": "composerMode.chat"
   },
   {
-    "key": "ctrl+shift+[",
-    "command": "editor.fold",
-    "when": "editorTextFocus"
+    "key": "cmd+l",
+    "command": "composerMode.chat"
   },
   {
-    "key": "ctrl+shift+]",
-    "command": "editor.unfold",
-    "when": "editorTextFocus"
+    "key": "cmd+e",
+    "command": "composerMode.background"
   }
 ]
